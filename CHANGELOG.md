@@ -3,8 +3,7 @@
 All thanks to Sofie, Isaquest, Janus92, Kochi, Sam, Sputnik, goob and every single member of my discord server that helped me develop this mod into existence.
 Special gratitude to Damon for mantaining and improving TundraExploration, the mod that started this all.
 
-
-## Unreleased
+## 3.4.0 - 2026-12-08
 
 - Updated Materials and Textures on BL-1 and BL-2
 - Updated BL-1 and BL-2 Heatshield
@@ -14,6 +13,7 @@ Special gratitude to Damon for mantaining and improving TundraExploration, the m
 - Removed RP1 patches (support will allegedly be on RP1 itself)
 - Remove unused aft flap
 - Allegedly fixed weird BL1 grid fin behavior?
+
 
 ## 3.3.2 - 2026-10-06
 

@@ -32,13 +32,13 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("3.3.2")]
-[assembly: AssemblyFileVersion("3.3.2")]
+[assembly: AssemblyVersion("3.4.0")]
+[assembly: AssemblyFileVersion("3.4.0")]
 
 [assembly: KSPAssembly(name: "StarshipExpansionProject"
                      , versionMajor: 3
-                     , versionMinor: 3
-                     , versionRevision: 2)]
+                     , versionMinor: 4
+                     , versionRevision: 0)]
 
 [assembly: KSPAssemblyDependency("Waterfall", 0, 0)]
 [assembly: KSPAssemblyDependency("B9PartSwitch", 0, 0)]
