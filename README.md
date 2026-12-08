@@ -30,8 +30,7 @@ I also have a discord server, enter for updates, dev talk or to have fun
 https://discord.gg/CQzk9H84pr
 
 ## Known Issues
-- Grid Fins can cause big roll oscillations if actuating with the engines, make sure to disable them on ignition
-- If you're experiencing wobbly grid fins, reduce the authority limiter (inconsistent)
+- (Allegedly fixed?) Grid Fins can cause big roll oscillations if actuating with the engines, make sure to disable them on ignition
 - Stock staging readings reads only part of cluster thrust data. Use KER or MJ instead
 
 ## LICENSE

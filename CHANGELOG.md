@@ -3,6 +3,18 @@
 All thanks to Sofie, Isaquest, Janus92, Kochi, Sam, Sputnik, goob and every single member of my discord server that helped me develop this mod into existence.
 Special gratitude to Damon for mantaining and improving TundraExploration, the mod that started this all.
 
+
+## Unreleased
+
+- Updated Materials and Textures on BL-1 and BL-2
+- Updated BL-1 and BL-2 Heatshield
+- Ported doublers and access hatches from BL-3 to BL-1 and BL-2
+- Added color to B9PS subtypes
+- Added zh-cn and fr-fr localization
+- Removed RP1 patches (support will allegedly be on RP1 itself)
+- Remove unused aft flap
+- Allegedly fixed weird BL1 grid fin behavior?
+
 ## 3.3.2 - 2026-10-06
 
 - Updated Extended Ablative
