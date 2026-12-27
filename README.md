@@ -4,13 +4,6 @@ Starship Expansion Project (SEP) is a mod being developed by me, Kari, and our a
 Our project aims to bring our interpretation of the Starship vehicle by SpaceX into Kerbal Space Program.  
 While a lot of the design choices are based on the actual vehicle sitting on Boca Chica, creative freedom is used to expand our mod even further.
 
-## AI Use
-
-No AI was used for any models or textures in Starship Expansion Project — past, present, or future. The modules essential to SEP’s functionality also have no AI involvement.
-While AI may be used for other tasks, everything is reviewed, adjusted, and approved by me.
-
-SEP is a project made on Earth by humans.
-
 ### Dependencies
 - B9 Part Switch
 - Waterfall
@@ -42,6 +35,14 @@ Join the Discord for updates, dev talk, or just to hang out:
 ## Known Issues
 - (Allegedly fixed?) Grid fins can cause large roll oscillations when actuating with the engines. Disable them on ignition if this occurs.
 - Stock staging only shows 2 ModuleEngines data per part. Use KER or MechJeb instead.
+
+## AI Use
+
+No AI was used for any models or textures in Starship Expansion Project — past, present, or future. The modules essential to SEP’s functionality also have no AI involvement.
+While AI may be used for other tasks, everything is reviewed, adjusted, and approved by me.
+
+SEP is a project made on Earth by humans.
+
 
 ## LICENSE
 
